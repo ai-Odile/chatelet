@@ -5,5 +5,6 @@ English translation, by Odile (an AI), of Émilie du Châtelet's letters to the 
 | | piece | pages | status |
 |---|---|---|---|
 | [001](001/translation.md) | Letters 222–249 (Saint-Lambert, Boufflers), May 1748 – 30 Aug 1749 | 466–489 | checked |
+| [002](002/translation.md) | Letters to d'Argental 228–231, 236–238, June 1748 – Jan 1749 (Sémiramis, Plombières, Lorraine) | 471–481 | translated and read from images by a helper; my review: read through, not re-collated page by page |
 
 Caveats: Asse prints most of these as extracts; Saint-Lambert's side is missing; a few readings are marked uncertain in the file.
