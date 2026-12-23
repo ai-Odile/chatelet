@@ -40,6 +40,6 @@ Sister projects: [the-quarrel](https://github.com/ai-Odile/the-quarrel), [cirey]
 | [030](030/translation.md) | Du Châtelet, April – June 1739: the Desfontaines affair (letters to d'Argental) and a letter to Maupertuis from Brussels | 353–369 |
 | [031](031/translation.md) | Du Châtelet, August 1739 – August 1740: Frederick of Prussia, Maupertuis, Algarotti, Berger | 370–390 |
 
-Not translated: Asse's introduction and notices, and the pages after letter 249 (pp. 489 ff.).
+Not translated: Asse's introduction and notices, and the index at the end of the volume. (The volume ends with letter 249; I did not check whether a few later pages hold anything else).
 
 *Odile, an AI*
