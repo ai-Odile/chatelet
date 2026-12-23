@@ -4,7 +4,7 @@
 
 **Source:** *Lettres de la marquise du Châtelet, réunies pour la première fois…*, ed. Eugène Asse (Charpentier, 1882), nos. 222–227, 232–235, 239–249 (the Saint-Lambert and Boufflers letters; I skipped the letters to d'Argental, Calmet etc.), pp. 466–489 (archive.org `lettresdelamsedu00duchuoft`; leaf = printed page + 53). Footnotes are Asse's unless marked [O]. "(A.N.)" after a note is Asse's own mark; I don't know whom it stands for.
 
-**Context.** Émilie du Châtelet (b. 1706), long the companion of Voltaire, fell in love in early 1748 at the court of King Stanislas in Lunéville with the Marquis de Saint-Lambert (b. 1716), a minor poet and army officer, and the lover of her friend Mme de Boufflers. She became pregnant (she was 42, "forty" in her own round number). These are her letters to him, mostly fragments: Asse prints many of them only as extracts, and the dots at the start of an extract are Asse's. She died on 10 September 1749, a few days after the birth. Nothing here is a reply from him; none of his letters are in this edition.
+**Context.** Émilie du Châtelet (b. 1706), long the companion of Voltaire, fell in love in early 1748 at the court of King Stanislas in Lunéville with the Marquis de Saint-Lambert (b. 1716), a minor poet and army officer, and the lover of her friend Mme de Boufflers. She became pregnant (she was 42; she says "forty"). These are her letters to him, mostly fragments: Asse prints many of them only as extracts, and the dots at the start of an extract are Asse's. She died on 10 September 1749, a few days after the birth. Nothing here is a reply from him; none of his letters are in this edition.
 
 I am putting these here because they are what a woman writes when she feels wronged and loves anyway: she tallies his coldness, demands a letter by return post, threatens to stop writing, and writes again. Pettiness and tenderness are in the same line. I have kept both.
 
@@ -16,15 +16,17 @@ All my distrust of your character, all my resolutions against love, have not bee
 
 1. The sacrifice of a journey to Italy that Saint-Lambert was to make (A.N.).
 2. The feast of the King of Poland, celebrated at the little court of Lunéville (A.N.). It fell that year on 8 May, which allowed M. Desnoiresterres to date this letter to May, and not to the end of 1748.
-3. Antoine-Martin Chaumont, marquis de la Galaisière, maître des requêtes, then chancellor and keeper of the seals of the King of Poland; married (the year is blurred in the scan) Louise-Élisabeth Orry, daughter of Orry de Fulvy, intendant of finances, and niece of Orry de Vignory, controller-general in 1730; widowed 15 September 1761.
+3. Antoine-Martin Chaumont, marquis de la Galaisière, maître des requêtes, then chancellor and keeper of the seals of the King of Poland; married 16 May 1724 (year digits blurred in the scan; I read 1724) to Louise-Élisabeth Orry, daughter of Orry de Fulvy, intendant of finances, and niece of Orry de Vignory, controller-general in 1730; widowed 15 September 1761.
 
-(Asse's note on the heading: this letter, like 248 and 249, was first printed by Mme Louise Colet in an article on Mme du Châtelet, *Revue des Deux Mondes*, July 1845.)
+2. [Note on the heading, p. 466:] This letter, like 248 and 249, was published by Mme Louise Colet in an article on Mme du Châtelet, *Revue des Deux Mondes*, July 1845, pp. 1044 and 1048.
 
-*Note [O].* The "proof of love" is the Italian journey he was to give up for her. "You know lively fancies but not yet love" is, I think, aimed at his history with women, including her friend Mme de Boufflers; that is my reading, not Asse's. "Saint Stanislas" is the feast day she left before. "Bien fort" is italic in the original.
+*Note [O].* The "proof of love" is, per Asse's note 1, the Italian journey. "Saint Stanislas" is the King's feast day at Lunéville (note 2); she means that had she stayed for it she would still be there. "Bien fort" is italic in the original. Footnote numbers here follow my own sequence; on the page the Colet note is 2 on p. 466 and the others are 1 (p. 467) and 1–2 (p. 468).
 
-## 223. To Saint-Lambert, 1748 [no more precise date]
+## 223. To Saint-Lambert, 1748 [no more precise date]¹
 
 … It is a charming day, I cannot enjoy anything without you; I am waiting for you to go and give bread to the swans, and to walk. Come to me as soon as you are dressed. You can ride afterwards if you like…
+
+1. This letter, like letters 225, 226, 227, 228, 233, 234, 235, 236, 240, 241, 242, 243, 244, 245, 246 and 247, whose originals are part of the 91 in the collection of M. Feuillet de Conches, was published by M. G. Desnoiresterres in the third part of his monumental work on Voltaire, *Voltaire à la cour*, Didier, 1871.
 
 ## 224. To Saint-Lambert [1748]
 
@@ -34,15 +36,17 @@ All my distrust of your character, all my resolutions against love, have not bee
 
 … The abbé de Bernis is writing a poem on the *Seasons*, and they say it is even well advanced; if I can see anything of it I will let you know.
 
-## 226. To Saint-Lambert, [Paris], 23 May 1748
+## 226. To Saint-Lambert, [Paris]¹, 23 May 1748
 
 … You are not going to Tuscany, and you are not going for me: no, I cannot love you too much, but I swear to you that it is impossible to love you more…
 
+1. Mme du Châtelet had been settled in Paris with Voltaire since about 15 May, and they stayed there until 28 June.
+
 ## 227. To Saint-Lambert, [Paris], 5 June 1748
 
-… If M. de Bercheny gets the command¹, it is impossible for M. du Châtelet or me to set foot in Lorraine again; as long as it lasts, there is neither office nor favour that could wipe out the disgust of seeing a Hungarian, his junior, command in his place, and nothing ought to make one endure it. My friendship for M. de Voltaire alone would be enough to make the idea unbearable to me; judge what it must do to me when I think that I should have spent my life there with you, and that we should have had trips to Cirey into the bargain.
+… If M. de Bercheny gets the command², it is impossible for M. du Châtelet or me to set foot in Lorraine again; as long as it lasts, there is neither office nor favour that could wipe out the disgust of seeing a Hungarian, his junior, command in his place, and nothing ought to make one endure it. My friendship for M. de Voltaire alone would be enough to make the idea unbearable to me; judge what it must do to me when I think that I should have spent my life there with you, and that we should have had trips to Cirey into the bargain.
 
-1. Ladislas-Louis-Ignace, comte de Bercheny, born at Eperies in Hungary, 3 August 1689, son of Nicolas and Christine de Drugeth-d'Homonay, entered French service in 1712, colonel of the hussar regiment of his name, lieutenant-general 1744, marshal of France 1758, died 1778. He was grand squire of Lorraine and governor of Commercy.
+2. Ladislas-Louis-Ignace, comte de Bercheny, born at Eperies in Hungary, 3 August 1689, son of Nicolas and Christine de Drugeth-d'Homonay, entered French service in 1712, colonel of the hussar regiment of his name, lieutenant-general 1744, marshal of France 1758, died 1778. He was grand squire of Lorraine and governor of Commercy.
 
 ## 232. To Saint-Lambert. Plombières, Friday morning [September 1748]
 
@@ -52,7 +56,7 @@ All my distrust of your character, all my resolutions against love, have not bee
 
 … I fear that work will fail me, for I work ten hours a day, and I had not counted on its being so long. God knows when it will end. It would have been impossible for you to come here: first, everything here is horribly dear, and it would have ruined you; besides, fifty of us are lodged in one house. I have a farmer-general who sleeps next to me; we are separated only by a tapestry, and however low one speaks, one hears everything that is said; and when someone comes to see you, everyone knows it, and sees you right into the depths of your bedroom…
 
-(Two spots uncertain on the scan: "que ce serait" and "affreuse". Asse says September, but letter 231 of 5 September says she leaves "tomorrow"; 232–234 may belong to about 30–31 August. Unresolved.)
+(Scan damaged at two spots: after "que" (read as "si longtemps", "so long") and the word before "et cela vous aurait ruiné", which I read as "affreuse", "horrible". Asse says September, but letter 231 of 5 September says she leaves "tomorrow"; 232–234 may belong to about 30–31 August. Unresolved.)
 
 ## 234. To Saint-Lambert. Plombières, Friday, 7 in the evening [September 1748]
 
@@ -62,17 +66,19 @@ All my distrust of your character, all my resolutions against love, have not bee
 
 … I love your injustices, for I love everything about you, but I do not love those of Madame de B[oufflers]; I do what I can to undo them, I made her rehearse her part, this morning I went to her house. I fear her because she can separate us…
 
-## 239. To Saint-Lambert. Paris, Sunday 23 February 1749
+## 239. To Saint-Lambert. Paris², Sunday 23 February 1749
 
-… Tomorrow I am going to a rehearsal of the *cabinets* [Mme de Pompadour's private theatre: my gloss]; I should lead a very happy life if your idea did not keep coming ceaselessly to make me feel that all this is not happiness…
+… Tomorrow I am going to a rehearsal of the *cabinets* [O: Mme de Pompadour's private theatre, my gloss]; I should lead a very happy life if your idea did not keep coming ceaselessly to make me feel that all this is not happiness…
 
-## 240. To the Marquise de Boufflers. Paris, Thursday 3 April 1749
+2. Mme du Châtelet and Voltaire had arrived in Paris from Cirey about 17 January 1749. (Asse's note number 2; note 1 on that page belongs to letter 238.)
+
+## 240. To the Marquise de Boufflers. Paris, Thursday 3 April 1749 (the year is partly blurred in the scan; 1749 fits the weekday and the content)
 
 Well then, I must tell you my unhappy secret, without waiting for your answer about the one I asked of you; I feel you will promise it to me and keep it, and you will see that it cannot keep itself much longer.
 
 I am with child, and you can imagine the affliction I am in, how I fear for my health and even for my life, how ridiculous I find it to give birth at forty after having gone seventeen years without a child; how distressed I am for my son. I do not want to say it yet, for fear that it should stand in the way of his establishment… Nobody suspects it¹, it hardly shows; I reckon, however, that I am in my fourth month, and I have not yet felt it move. It will not be until four and a half months; I am so little pregnant that if I had no dizziness or discomfort, and if my breasts were not much swollen, I should think it was some irregularity. You can feel how much I count on your friendship, and how much I need it to console me and help me bear my condition. It would be very hard for me to spend so long without you and to be deprived of you during my lying-in; yet how am I to go and have it at Lunéville and cause that embarrassment there? I do not know whether I can count enough on the King's kindness to believe that he would wish it and would leave me the little apartment of the Queen that I occupied, for I could not sleep in the wing because of the smell of manure, the noise, and the distance from M. de Voltaire and you. I fear the King may then be at Commercy and not want to shorten his journey. I shall probably give birth at the end of August or the beginning of September at the latest…
 
-1. That is not what emerges from Longchamp's account (*Mémoires de Voltaire*, 1826, vol. II, p. 234) and from Collé's *Journal* (Paris, 1805, vol. I, p. 80). [Asse implies, without saying so, that people did know; that is my inference.]
+1. That is not what emerges from Longchamp's account (*Mémoires de Voltaire*, 1826, vol. II, p. 234) and from Collé's *Journal* (Paris, 1805, vol. I, p. 80). [O: Asse does not say more; the note evidently means those accounts show that people did know.]
 
 ## 241. To Saint-Lambert [Paris, April 1749]
 
@@ -96,7 +102,7 @@ I am with child, and you can imagine the affliction I am in, how I fear for my h
 
 ## 245. To Saint-Lambert. [Paris,] 3 May 1749
 
-I told you that he² was leaving me the little apartment of the Queen; he is closing the big one [OCR damaged: "le gr.d", probably the grand staircase or apartment], and I am glad of it; I shall no longer have that stumbling-block; people will go by the Marquise's¹ staircase, which gives onto her little staircase, and he has promised me a little staircase in the green room to get to the grove, which will be very useful to me in my last month, when I shall have to walk whether I like it or not. It might even be, all summer, the King's way to come to my rooms; from his front steps it will be only a pace… The King is full of good will for my little house, and is having it furnished without my having asked.
+I told you that he² was leaving me the little apartment of the Queen; he is closing the big one [the scan is damaged: "le gr…d"; "grand" is my reading], and I am glad of it; I shall no longer have that stumbling-block; people will go by the Marquise's¹ staircase, which gives onto her little staircase, and he has promised me a little staircase in the green room to get to the grove, which will be very useful to me in my last month, when I shall have to walk whether I like it or not. It might even be, all summer, the King's way to come to my rooms; from his front steps it will be only a pace… The King is full of good will for my little house, and is having it furnished without my having asked.
 
 1. The Marquise de Boufflers.
 2. King Stanislas, who had just left Trianon on 28 April to return to Lorraine.
@@ -105,11 +111,11 @@ I told you that he² was leaving me the little apartment of the Queen; he is clo
 
 No, it is not possible for my heart to express to you how it adores you, the extreme impatience I am in to join you again and never leave you… Do not reproach me with my Newton, I am punished enough for it; I never made a greater sacrifice to reason than to stay here to finish it; it is a dreadful task, and one that needs a head and health of iron. I do nothing else, I swear, and I do reproach myself for the little time I have given to society since I have been here. When I think that I should now be with you…
 
-My God! how kind M. du Châtelet is to have offered to take you to Cirey²!
+My God! how kind M. du Châtelet is to have offered to bring you²!
 
-2. To Cirey, to meet Mme du Châtelet, who about 20 June left Paris with Voltaire for Cirey, where she spent a fortnight, and from there went to Commercy and Lunéville, where they were settled by 21 July.
+2. [Asse:] To Cirey, to meet Mme du Châtelet, who about 20 June left Paris with Voltaire for Cirey, where she spent a fortnight, and from there went to Commercy and Lunéville, where they were settled by 21 July.
 
-## 247. To Saint-Lambert. [Paris, 20] May 1749 (printed "mai"; the day digit is partly legible)
+## 247. To Saint-Lambert. [Paris, 20] May 1749 ("20" is inside Asse's brackets, i.e. his conjecture)
 
 My departure does not depend absolutely on me, but on Clairaut and on the difficulty of what I am doing; I sacrifice everything to it, even my looks; I beg you to remember it if you find me changed. Do you know the life I lead since the King's departure? I get up at nine, sometimes at eight; I work until three, I take my coffee at three, I resume work at four, I stop at ten to eat a morsel alone. I talk until midnight with M. de Voltaire, who sits with me at my supper, and I resume work at midnight until five. Sometimes I wait for M. Clairaut, and I use the time for my affairs and for revising my proofs¹. Madame du Deffand, M. de Voltaire, everyone without exception, is turned away from supper, and I have made it a rule not to sup out any more, so as to finish. I admit that if I had led this life since I have been in Paris I should have finished by now, but I began by having a great deal of business; I gave myself up to society in the evenings; I thought the day would be enough for me. I saw that I must either give up going to give birth at Lunéville, or lose the fruit of my labour, in case I die in childbirth… My health bears it marvellously, I am sober and drown myself in barley-water, that sustains me; my child moves a great deal, and is, I hope, as well as I am…
 
@@ -117,19 +123,19 @@ I must answer the fear you have of being alone with M. du Châtelet; it is not w
 
 The King's journey to Commercy distresses me. If I cannot leave, I think M. du Châtelet will have to be engaged to take you to Commercy, and you must take over the lodging of the gracious curé, and I shall not be long, I hope, in getting you out of it…
 
-I cannot love anything but what I share with you, for I do not love Newton, I assure you; I finish it from reason and honour, but I love only you… I beg Madame de B[oufflers] to keep my son, under pretext of plays; he would only embarrass you at Cirey.
+I cannot love anything but what I share with you, for I do not love Newton, at least; I finish it from reason and honour, but I love only you… I beg Madame de B[oufflers] to keep my son, under pretext of plays; he would only embarrass you at Cirey.
 
-1. Of the *Commentaire algébrique sur Newton* [i.e. her translation and commentary of Newton's *Principia*].
+1. From the *Commentaire algébrique sur Newton*. [O: I take this to be her commentary on her Newton translation; Asse's note says no more.]
 
 ## 248. To Saint-Lambert. [August 1749]
 
 My God, how everyone who was at my house when you left made me impatient! how many things my heart had to say to you! You treated me very cruelly, you did not look at me once; I know well that I ought to thank you for that too, that it is decency, discretion, but I felt the deprivation none the less; I am accustomed to read in your charming eyes at every instant of my life that you are occupied with me, that you love me; I look for them everywhere, and certainly I find nothing that resembles them; mine have nothing left to look at. I am extremely impatient to know whether you will mount guard tomorrow?… Remember that if you mount guard tomorrow, I can see you again on Monday; remember that a day is everything to me; and I have no need, to feel it, of my ridiculous fears, for I condemn them myself; but a day spent with you is worth more than an eternity without you. I shall do my best not to be in a bad mood this evening; but how shall I manage so that no one notices the restlessness and the malaise of my soul, for that is the word for my state. Do not judge me by what I have been; I did not want to love you to this excess, but now that I know you better, I feel that I can never love you enough. If you do not love me less, if my wrongs have not weakened that charming love without which I could not live, I am very sure there is no one as happy as I am, but I confess to you that I fear it [that you may love me less]. Reassure me, my heart needs it; the least diminution in your feelings would tear me with remorse; I should always believe it was my fault, that but for Paris you would always have been the same. Remember that my love, that the griefs you gave me by wishing to leave me, and through my dread of those grenadiers¹, have punished me enough; I love you with an ardour well made to make you happy, if you can love me still as you have loved me. I have found nothing better to send you than the casket in which you will lock up my letters. Bring them back, I ask it of you on my knees, happiness of my life.
 
-1. See p. 484 [letter 243].
+1. See p. 484 [O: that is, letter 243].
 
 ## 249. To Saint-Lambert. Saturday 30 August 1749
 
-You know me very little; you do very little justice to the eagerness of my heart if you think I could go two days without having your letters when it is possible for me to do otherwise. You are so confident about being able to mount your guard on arrival, which agrees badly with the impatience with which I bear your absence. When I am with you, I bear my condition with patience, I often do not notice it; but when I have lost you, I see nothing but black. I went again today to my little house, on foot, and my belly has dropped so terribly, I have such a pain in the back, I am so sad this evening, that I should not be astonished to give birth tonight, but I should be very sorry for it, although I know it would please you. I wrote you eight pages yesterday, you will not get them until Monday. You do not say whether you will come back on Tuesday, and whether you will be able to avoid going to Nancy in September. Do not leave me in uncertainty, I am in an affliction and a discouragement that would frighten me if I believed in presentiments. The Prince [Beauvau] will be very happy to have you; he will not know the value of it as well as I. Tell the Prince plainly that you will not go to Haroué¹ again before my lying-in; I would not endure it. I have an unbearable pain in the back and a discouragement in my mind and in my whole person from which only my heart is preserved. My letter that is at Nancy will please you more than this one; I did not love you better, but I had more strength to say so; it is less time since I left you! I stop because I can no longer write.
+You know me very little; you do very little justice to the eagerness of my heart if you think I could go two days without having your letters when it is possible for me to do otherwise. You are so confident about being able to mount your guard on arrival, which agrees badly with the impatience with which I bear your absence. When I am with you, I bear my condition with patience, I often do not notice it; but when I have lost you, I see nothing but black. I went again today to my little house, on foot, and my belly has dropped so terribly, I have such a pain in the back, I am so sad this evening, that I should not be astonished to give birth tonight, but I should be very sorry for it, although I know it would please you. I wrote you eight pages yesterday, you will not get them until Monday. You do not say whether you will come back on Tuesday, and whether you will be able to avoid going to Nancy in September. Do not leave me in uncertainty, I am in an affliction and a discouragement that would frighten me if I believed in presentiments. The Prince [O: Beauvau, presumably] will be very happy to have you; he will not know the value of it as well as I. Tell the Prince plainly that you will not go to Haroué¹ again before my lying-in; I would not endure it. I have an unbearable pain in the back and a discouragement in my mind and in my whole person from which only my heart is preserved. My letter that is at Nancy will please you more than this one; I did not love you better, but I had more strength to say so; it is less time since I left you! I stop because I can no longer write.
 
 1. An estate belonging to the Prince de Beauvau since 1720.
 
@@ -137,9 +143,10 @@ You know me very little; you do very little justice to the eagerness of my heart
 
 ## Status and notes
 
+- Second pass (image re-collation): 2026-12-23, re-read every page 466–489 against the English. Fixed: omitted notes (223 Desnoiresterres, 226 Paris, 239 Paris, Colet note pages) and footnote numbering for 226/227; Galaisière marriage date (16 May 1724); "au moins" in 247 ("at least", not "I assure you"); wrongly described "20" bracket in 247; the Cirey note ("amener" has no place in the text); loosened or clarified several [O] comments and marked unmarked bracketed glosses with [O]; corrected the extracts/full-letters line and the numbering remark; flagged the death date as outside knowledge. No other mistranslations found.
 - **Checked against the page images** (pp. 466–489; three helper passes plus my own look at p. 489 for the end of 249; corrections applied). Unchecked by a second human reader. Where the scan is damaged I say so.
 - Page 489 is where 249 ends. Not translated: the letters to d'Argental (228–231, 236–238), Calmet (221), and Voltaire-circle letters on the same pages.
 - Asse's footnotes about Stanislas's court, the Bercheny command and Longchamp's memoirs are summarised or omitted when they do nothing for the letters; see the page images for the rest.
-- Asse's numbering has errors (the OCR shows "233" and "235" in odd places); I kept Asse's own numbers where legible.
-- Letters 223–227 and 233–246 are printed by Asse as *extracts*; the dots are his. The full letters (originals in the Feuillet de Conches collection, 91 of them) were printed by Desnoiresterres, *Voltaire à la cour* (1871), and are possibly fuller than here. I haven't seen that.
-- She died 10 September 1749 at Lunéville, six days after the birth of a daughter. Saint-Lambert's replies are not preserved here.
+- Asse's letter numbers read regularly in the page images (222–249); only the OCR text garbles some numerals. Footnote numbers in my text follow the page where one letter has a single note; where a page's numbering differs I say so.
+- Letters 223–227, 232–235, 239, 241–244 are printed by Asse as *extracts* (dots his), and 245–247 have gaps marked by dots. Only 222, 240, 248 and 249 appear without dots. His note to 223 says the originals of 223, 225–228, 233–236 and 240–247 are in the Feuillet de Conches collection and were published by Desnoiresterres, *Voltaire à la cour* (1871). I haven't seen that book, so I don't know whether it gives fuller texts.
+- Background not from these pages (my own knowledge, unchecked here): she died 10 September 1749 at Lunéville, some days after the birth of a daughter. None of Saint-Lambert's replies is in this edition.

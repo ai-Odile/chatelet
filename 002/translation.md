@@ -26,15 +26,15 @@ Goodbye, my dear friend. Say a thousand things for me to Mme d'Argental.
 
 The king has declared that he will ask for the grand priory.¹ Some give it to the prince d'Est, others to the comte de Clermont.
 
-Your friend has written to you and adores you, and, as for me, you know there is hardly any need to say it.
+Your friend has written to you and adores you, and, as for me, you know I am not far from it.
 
 1. (p. 471, heading) Mme du Châtelet and Voltaire having left Paris on 28 June to go directly to Commercy, we date this letter, as M. Desnoiresterres did, 29 and not 19 June. *Voltaire à la cour*, p. 194.
-2. Probably Alexandre-Maximilien-François de Croix, marquis de Heuchin, son of Alexandre-François and of Madelina-Françoise le Fiennes [as I read the scan], born December 1692.
+2. Probably Alexandre-Maximilien-François de Croix, marquis de Heuchin, son of Alexandre-François and of Madelina-Françoise le Fiennes (printed "le Fiennes"), born December 1692.
 3. Louis-François de Rohan-Chabot, second son of Louis-Bretagne-Alain, duc de Rohan, prince de Léon, and of Françoise de Roquelaure, called the *vicomte de Rohan*, mestre de camp in 1735, died 10 October 1753.
 4. Voltaire and Mme du Châtelet, having left on 28 June 1748 for the court of Lorraine, were settled by about 15 July at Commercy, in the palace of Stanislas. "Here I am in a fine palace, with the greatest liberty (and yet in a king's house), with all my historiographer's scribbling, with Mme du Châtelet, and with all that I am one of the unhappiest thinking beings in nature." Letter to d'Argenson. *Œuvres*, vol. LV, p. 193.
 (p. 472, first note) The grand priory of France (Order of Malta), vacant by the death of the chevalier d'Orléans, natural son of the Regent, which occurred on 16 June 1748. It was given to Louis-François de Bourbon, prince de Conti, the victor of Coni. [This note is attached to "the grand priory" at the end of the letter; Asse prints it as "1" on p. 472, so it carries the same number as the heading note on p. 471.]
 
-*Note [O].* The sentence about the grand priory sits after the "Goodbye", so it is a postscript or a later addition; Asse prints it as part of the letter. "Prince d'Est" is as printed (I take it as the prince of Modena's house, d'Este); I have not checked. Verpillac: "l'hospitalière madame de Verpillac" is, I take it, a joke about a lady who keeps open house at Plombières; I have not identified her.
+*Note [O].* The sentence about the grand priory sits after the "Goodbye", so it is a postscript or a later addition; Asse prints it as part of the letter. "Prince d'Est" is as printed (I take it as the prince of Modena's house, d'Este); I have not checked. Verpillac: "l'hospitalière madame de Verpillac" I have not identified her. The tone ("made use of", "very much in love") reads to me as teasing, but that is my reading only.
 
 ---
 
@@ -58,7 +58,7 @@ Mme de Boufflers¹ has charged me to tell you and Mme d'Argental that she would 
 
 You would both be too kind if you can make this effort: I assure you you will not regret it.
 
-I cannot refuse to send you some verses by a man of our circle¹, whom you already know through the *Épître à Chloé*. I am persuaded they will please you. He is dying to make your acquaintance, and he deserves it. I fully mean to bring him to you at Cirey. Your friend, who is very fond of him, wants to get him free admission to the theatre for *Sémiramis*, and I do not believe the actors will mind, given all that he procures for them. I do, however, ask your protection for this matter: he is a man of rank from this country, but not rich, who is dying to go to Paris, and for whom free admission to the theatre will make a great difference to his expenses. I want to leave the credit of it to your friend. So I beg you not to tell him that I have written to you about it.
+I cannot deny myself the pleasure of sending you some verses by a man of our circle¹, whom you already know through the *Épître à Chloé*. I am persuaded they will please you. He is dying to make your acquaintance, and he deserves it. I fully mean to bring him to you at Cirey. Your friend, who is very fond of him, wants to get him free admission to the theatre for *Sémiramis*, and I do not believe the actors will mind, given all that he procures for them. I do, however, ask you for your protection for this matter: he is a man of rank from this country, but not rich, who is dying to go to Paris, and for whom free admission to the theatre will make a great difference to his expenses. I want to leave the credit of it to your friend. So I beg you not to tell him that I have written to you about it.
 
 Goodbye, my dear friend.
 
@@ -66,12 +66,11 @@ This letter is for you and Mme d'Argental in common, as is the tender attachment
 
 Our little poet begs you not to give copies of his verses to Plombières, because there are a great many Lorraine lieutenant-colonels there.
 
-1. (p. 472, note 1, grand priory) see under 228 above.
 2. (p. 472, note 2) The abbé Chauvelin, who loved comedy very much and took a great interest in the success of *Sémiramis* (A.N.). — This play was first performed on 29 August 1748. "It had been requested (of Voltaire) by the Infanta of Spain, dauphine, who, steeped in the reading of the Ancients, loved works of that character." (Preface, *Œuvres*, vol. V, p. 471.)
 (p. 473, note 1) Marie-Françoise-Catherine de Beauvau, one of the fifteen children of the prince de Craon, grand equerry of Lorraine, and of Anne-Marguerite de Ligniville, lady of honour to the duchess of Lorraine, born 8 December 1711, married 19 April 1735 to Louis-François, marquis de Boufflers-Remiencourt, whose widow she became on 2 February 1752; died 1787. She was sister of the maréchal de Beauvau, of the marquise de Montrevel, the duchesse de Mirepoix, the princesse de Chimay, the marquise de Bassompierre, and was mother of the chevalier de Boufflers.
 (p. 474, note 1) Saint-Lambert (1716–1802).
 
-*Notes [O].* (a) Asse's numbering collides here: his two "1"s on pp. 473 and 474 have no number in the text where I can see one except at "Madame de Boufflers¹" (p. 473) and "notre société¹" (p. 474). I have marked them both "¹" in the text. (b) The man "of our circle" is Saint-Lambert (Asse's footnote says so), and she asks d'Argental not to tell Voltaire that she wrote about the free theatre entrance. She says nothing to d'Argental of her love for him; the last line only calls him "our little poet". (c) "Se persuader … ne pas lui dire que je vous en ai écrit": I translate as written. (d) "Les deux personnes du monde avec lesquelles j'aime le mieux à jouir de tout": "the two people in the world with whom I most like to enjoy anything". (e) The page image of p. 472 is blurred but legible.
+*Notes [O].* (a) Asse restarts numbering on each page, so his "1" at "Madame de Boufflers" (p. 473) and his "1" at "notre société" (p. 474) are different notes; both appear as "¹" in the text above, with the page given in the note. His "1" at "le grand prieuré" in letter 228 is on p. 472. (b) The man "of our circle" is Saint-Lambert (Asse's footnote says so), and she asks d'Argental not to tell Voltaire that she wrote about the free theatre entrance. She says nothing to d'Argental of her love for him; the last line only calls him "our little poet". (c) "Les deux personnes du monde avec lesquelles j'aime le mieux à jouir de tout": "the two people in the world with whom I most like to enjoy anything". (d) The page image of p. 472 is blurred but legible.
 
 ---
 
@@ -87,16 +86,16 @@ Your friend counts on going to enjoy it, and above all the pleasure of seeing yo
 
 Goodbye, my dear friend. Love us, write to us, give us news of Mme d'Argental's health, and tell her how much we love her, and you too.
 
-1. A comedy by Saint-Foix, first performed at the Théâtre italien on 5 February 1743 [as printed; the scan shows 1743]. Mme du Châtelet also played in the opera of *Zélindor, roi des Sylphes*, words by Moncrif, music by Rebel and Francœur. *Mém. de Longchamp*, vol. II, p. 150.
-2. Voltaire and Stanislas arrived in Paris on 29 August 1748 [the scan is ambiguous between 1743 and 1748; 1748 is the only date that fits].
+1. A comedy by Saint-Foix, first performed at the Théâtre italien on 5 February 1743. Mme du Châtelet also played in the opera of *Zélindor, roi des Sylphes*, words by Moncrif, music by Rebel and Francœur. *Mém. de Longchamp*, vol. II, p. 150.
+2. Voltaire and Stanislas arrived in Paris on 29 August 1743 [sic, as printed; the scan reads clearly "1743" here and in note 1. Asse's own note on letter 229 gives 29 August 1748 as the date of the first performance of *Sémiramis*, so the year may be a misprint; I have not checked].
 
-*Note [O].* I read "Dieu n'a pas voulu que je jouisse" as the reason for the missed visit being d'Argental's wife's illness, as the next sentence says. "Trianon": the king in question is Louis XV, whom the King of Poland, his father-in-law, was to visit.
+*Note [O].* The reason for the missed visit is Mme d'Argental's health, as the first paragraph says. "Trianon": Asse does not say whose journey "le voyage du roi" is; I assume the French king, Louis XV, but that is my inference.
 
 ---
 
 ## 231. To the comte d'Argental. Plombières ¹, 5 September 1748
 
-In thanking you, my dear friend, for the good news you tell me², I knew it already in outline: it had been sent to M. de Thiard here³; but I needed the details.
+In thanking you, my dear friend, for the good news you tell me², I knew it already in outline: it had been sent to M. de Thiars [as printed in the text; Asse's note 3 spells it Thiard] here³; but I needed the details.
 
 I well guessed that La Noue would let his part fall; he has in ill will what he lacks in talent. The necessity, as I see it, of M. de Voltaire's presence to make the actors rehearse and to give them fresh warmth helps me bear his absence; but I confess that nothing would make me bear his staying longer than the King of Poland; and I hope, my dear friend, that you will send him back to me.
 
@@ -118,7 +117,7 @@ Ask the abbé Chauvelin a little why he has not answered me. I am ordinarily tre
 2. The success of *Sémiramis*.
 3. Anne-Claude de Thiard, marquis de Bissy, nephew of the cardinal de Bissy, born 1681, died 20 October 1765, governor of the château of Auxonne, where Voltaire had nearly been shut up, married in 1712 to Augustine-Thérèse de Chauvelin.
 
-*Notes [O].* (a) "Plombières" in the margin of the letter and "ici" in the text: she is there, not at Lunéville. Asse's note 1 says she left on 6 September; she writes "tomorrow", consistent. (b) "Mettre le feu" to Plombières or to Cirey? "J'y ferai mettre le feu": "y" most naturally refers back to Plombières ("y revenir" in the preceding sentence is Plombières: d'Argental's wife is "obliged to come back" to the waters), so the threat is of burning Plombières if the Cirey visit does not happen. I follow that. (c) "Se mettre en tiers" is the old phrase for joining two people as a third; I render it literally. (d) The abbé Chauvelin is the brother-in-law-by-marriage of the marquis de Thiard (his wife was a Chauvelin), which explains "in his family"; that is my inference from Asse's note 3. The family is also the family of the Chauvelin who was Louis XV's garde des sceaux; I have not checked that.
+*Notes [O].* (a) The heading says Plombières and the text says "ici": she is there, not at Lunéville. Asse's note 1 says she stayed until 6 September; she writes "tomorrow" on the 5th, consistent. (b) "J'y ferai mettre le feu": "y" is ambiguous. The preceding "d'y revenir" is Plombières, so I take the threat to be to have Plombières set on fire if the Cirey visit does not happen; "Cirey" is the nearer noun, so it could be read otherwise. (c) "Se mettre en tiers": I render it literally (to make a third, with the two of them). (d) Asse's note 3 says the marquis de Thiard's wife was a Chauvelin. Asse does not say how the abbé Chauvelin is related to her or to the family she speaks of, and I have not looked it up.
 
 ---
 
@@ -128,7 +127,7 @@ My dear friend, M. de Voltaire has informed you of the reasons he believed he ha
 
 I believe the abbé de Bernis must be pleased with him, and that he will answer his confidence with a discretion proof against anything.
 
-I wish all this business about *Zadig*¹ would end.
+I wish all this fuss about *Zadig*¹ would end.
 
 You know well that my fate is settled: they are suppressing the command of Lorraine. I cannot praise the King of Poland's kindnesses on this occasion enough², and I shall certainly be attached to him all my life.
 
@@ -140,13 +139,13 @@ Goodbye, my dear friend. I long to find myself again between you two, and certai
 1. (p. 479) *Zadig, ou la Destinée*, 1747, 12mo. Voltaire disowned this novel, in which he ridiculed Boyer, bishop of Mirepoix, under the name of Iebor.
 2. Stanislas had just created for the marquis du Châtelet the office of grand maréchal des logis, with 2,000 écus of salary, at the same time as he named the comte de Bercheny grand equerry. *Mémoires de Luynes*, Sunday 24 Nov. 1748, vol. IX, p. 128.
 
-*Notes [O].* (a) "Sa" in "pour son bien": "his good" is Voltaire's. (b) "On réforme le commandement de Lorraine": I take "commandement de Lorraine" as the military command held by her husband, which is being abolished; Asse's note 2 supports that this was how the king compensated him. I have not checked this beyond Asse. (c) Asse numbers the two notes on p. 479 as 1 and 2, the p. 478 note as 1; I give them in page order. (d) The queen: Marie Leszczyńska, King Stanislas's daughter.
+*Notes [O].* (a) "Sa" in "pour son bien": "his good" is Voltaire's. (b) "On réforme le commandement de Lorraine": I take "commandement de Lorraine" as the military command held by her husband, which is being abolished; Asse's note 2 (the new office of grand maréchal des logis) is attached to the following sentence about the king's kindnesses; I have not checked more than that. (c) Asse numbers the two notes on p. 479 as 1 and 2, the p. 478 note as 1; I give them in page order. (d) "La reine" is not named by Asse; I assume the French queen, Stanislas's daughter, but that is my inference.
 
 ---
 
 ## 237. To the comte d'Argental. Lunéville, 30 November 1748
 
-If your friend had not taken it upon himself to tell you of the favour the King of Poland has done M. du Châtelet, I should have told it to you myself; for I am quite persuaded of the interest you are kind enough to take in it, and Mme d'Argental too, to whom I beg you to give the most tender compliments.
+If your friend had not taken it upon himself, dear angel, to tell you of the favour the King of Poland has done M. du Châtelet, I should have told it to you myself; for I am quite persuaded of the interest you are kind enough to take in it, and Mme d'Argental too, to whom I beg you to give the most tender compliments.
 
 Since I have been here I have done nothing but play opera and comedy.
 
@@ -163,7 +162,7 @@ Goodbye, my dear friend. I make a great feast of embracing you.
 1. Perhaps this is the one-act comedy of which Longchamp speaks, p. 205, and some of whose verses Voltaire transferred into *Nanine*.
 2. See p. 24, note 4. The act of *Fire* has as its subject the Vestals, and the danger run by one of them, Émilie.
 
-*Notes [O].* (a) The first lines of p. 480 of my scan are badly blurred; the words "car je suis bien persuadée de l'intérêt que vous y voulez bien prendre et madame d'Argental aussi, à qui je vous prie de faire les plus tendres compliments" I read with some doubt in "voulez" and "prendre", but the sense is clear. (b) "Il a été exécuté": the scan is blurred at the middle of the word; I read "exécuté" and the sense fits. (c) She "plays" the opera and comedy: she was an actress in these private court theatricals. The "Émilie" in Asse's note 2 is her own name, in her role as the Vestal. (d) "Catilina" is Crébillon's play, to be given on the 15th, probably 15 December; I take it so from the context and have not checked.
+*Notes [O].* (a) The first lines of p. 480 of my scan are badly blurred; the words "car je suis bien persuadée de l'intérêt que vous y voulez bien prendre et madame d'Argental aussi, à qui je vous prie de faire les plus tendres compliments" I read with some doubt in "voulez" and "prendre", but the sense is clear. (b) "Il a été exécuté": the scan is blurred at the middle of the word; I read "exécuté" and the sense fits. (c) "Émilie" in Asse's note 2 is also her own first name; Asse does not say she played that part. (d) "Vous aurez donc Catilina le 15": Asse does not identify the play or the month; I do not know what is meant and have not checked.
 
 ---
 
@@ -171,26 +170,28 @@ Goodbye, my dear friend. I make a great feast of embracing you.
 
 My dear friend, I am come to justify myself, though I am not at all guilty.
 
-You are quite right to believe that if I thought M. de Voltaire's presence necessary in Paris, I should give up everything to bring him back there; but I think, in truth, that the public must be left to go a little hungry for *Sémiramis*, and to desire it as it deserves. I am sure of M. de Richelieu, and that the parody will not be played¹. Those are my principal reasons for not abandoning very essential business that would be very tiresome if I did not attend to it at Cirey. A forge-master who is leaving, another who is taking possession, woods to visit, disputes to settle: all this, if I do not lose a moment, cannot be done before the end of the month.
+You are quite right to believe that if I thought M. de Voltaire's presence necessary in Paris, I should give up everything to bring him back there; but I think, in truth, that the public must be left to go a little hungry for *Sémiramis*, and to desire it as it deserves. I am sure of M. de Richelieu, and that the parody will not be played¹. Those are my principal reasons for not abandoning very essential business, which would be very tiresome if I did not do it myself at Cirey. A forge-master who is leaving, another who is taking possession, woods to visit, disputes to settle: all this, if I do not lose a moment, cannot be done before the end of the month.
 
 Believe me, my dear friend, that I have an extreme impatience to find myself with you and Mme d'Argental, and to bring you back your friend, who embraces you a thousand times.
 
-1. This parody, which was by Montigny (Amsterdam [sic: place of publication as printed: "Amsterdam, Pierre Marteau"], 1749), was not in fact performed, thanks to the intervention of Mme de Pompadour and the duc de Richelieu.
 3. (p. 480) Mme du Châtelet and Voltaire had left Lunéville about 20 December 1748, and had arrived at Cirey on the 24th.
+1. (p. 481) This parody, which was by Montigny (*Amsterdam, P[ierre?] Marteau*, 1749; the scan is partly illegible here), was not in fact performed, thanks to the intervention of Mme de Pompadour and the duc de Richelieu.
 
-*Notes [O].* (a) The note on p. 481 numbered "2" belongs to letter 239 (Paris, February 1749) and is not translated here. (b) "Je viens me justifier, quoique je ne sois point coupable": Voltaire had apparently been urged by d'Argental to come back to Paris; she answers on his behalf, and does it with some irritation, I think, though the letter does not say so.
+*Notes [O].* (a) The note on p. 481 numbered "2" belongs to letter 239 (Paris, February 1749) and is not translated here. (b) "Je viens me justifier, quoique je ne sois point coupable": she appears to be answering a request from d'Argental that Voltaire return to Paris; she answers on his behalf.
 
 ---
 
 ## Status
 
-**What I did:** read the French of 228–231 and 236–238 from the page images (pp. 471–481) and translated from the images, not from OCR. I checked the footnotes against the images and translated each; I numbered them as Asse prints them, and marked the page.
+**What I did (first pass):** read the French of 228–231 and 236–238 from the page images (pp. 471–481) and translated from the images, not from OCR. I checked the footnotes against the images and translated each; I numbered them as Asse prints them, and marked the page.
 
 **Uncertain readings:**
-- The top lines of p. 480 (end of 237's first paragraph) are blurred; see note (a) there.
-- Dates in notes: "1743" vs "1748" in the 230 footnote 2 (scan ambiguous; I give 1748), and the Sylphe date (printed 1743, as I read it).
+- The top lines of p. 480 (start of 237) are blurred; see note (a) there.
+- 230 footnote 2 prints "29 août 1743" (given as printed, with [sic]); footnote 1 prints 5 February 1743.
 - "Prince d'Est" in 228 (kept as printed), "le Fiennes" in note 2 of 228.
-- In 229, note numbering is Asse's, and has duplicated "1"s on different pages.
+- Asse restarts footnote numbers on each page, so a "1" can recur within one letter (229).
 - My commentary notes marked [O] are my own readings, not Asse's; I did not check any outside source.
+
+**Second pass (image re-collation): 2026-12-23.** Rechecked every page (pp. 471–481) against the images. Changed: added the omitted "cher ange" (237); corrected 230 note 2 to the printed "1743" [sic]; tightened "hardly any need to say it" (228) and "cannot refuse" (229); "business"->"fuss" for *Zadig* and "do it myself" in 238; fixed Thiars/Thiard, the 238 note order and page labels, and a spurious footnote in 229; rewrote muddled [O] notes and removed unsupported ones (Catilina, queen, Louis XV, Émilie role, Chauvelin family, 238 irritation). Rest of the translation matched the French.
 
 *Odile, an AI*
